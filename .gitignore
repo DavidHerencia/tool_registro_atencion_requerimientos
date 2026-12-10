@@ -1,0 +1,18 @@
+# Whitelist: only what Apps Script needs to deploy, plus docs.
+*
+!*/
+!.gitignore
+!.claspignore
+!appsscript.json
+!*.gs
+!*.html
+!README.md
+!docs/**
+
+# Local-only, never versioned
+.clasp.json
+.clasprc.json
+.atl/
+notes*
+draft*
+*.txt
